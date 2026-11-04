@@ -1,11 +1,27 @@
 [
   {
-    "id": "portfolio0",
-    "title": "Collage with watercolors",
+    "id": "portfolio4",
+    "title": "Pop up book experiment",
     "category": "",
     "description": "",
-    "image": "assets/portfolio-0.jpg",
-    "alt": "Watercolor collage of colorful flowers by Cailin Osborne"
+    "image": "assets/portfolio-4.jpg",
+    "alt": "Above & below \u2014 work by Cailin Osborne"
+  },
+  {
+    "id": "beatles-3",
+    "title": "Beatles book illustration I",
+    "category": "",
+    "description": "",
+    "image": "assets/beatles-3.jpg",
+    "alt": "Square collage illustration from the Beatles book project"
+  },
+  {
+    "id": "portfolio1",
+    "title": "Environmental design",
+    "category": "",
+    "description": "",
+    "image": "assets/portfolio-1.jpg",
+    "alt": "Somewhere magical \u2014 work by Cailin Osborne"
   },
   {
     "id": 6,
@@ -17,20 +33,20 @@
     "alt": "Animated birds flying over colorful mountains"
   },
   {
-    "id": "portfolio1",
-    "title": "Environmental design",
+    "id": "beatles-4",
+    "title": "Beatles book illustration II",
     "category": "",
     "description": "",
-    "image": "assets/portfolio-1.jpg",
-    "alt": "Somewhere magical \u2014 work by Cailin Osborne"
+    "image": "assets/beatles-4.jpg",
+    "alt": "Square collage illustration from the Beatles book project"
   },
   {
-    "id": "portfolio2",
-    "title": "Exploration",
+    "id": "portfolio0",
+    "title": "Collage with watercolors",
     "category": "",
     "description": "",
-    "image": "assets/portfolio-2.jpg",
-    "alt": "A quiet moment \u2014 work by Cailin Osborne"
+    "image": "assets/portfolio-0.jpg",
+    "alt": "Watercolor collage of colorful flowers by Cailin Osborne"
   },
   {
     "id": "portfolio3",
@@ -49,12 +65,21 @@
     "alt": "Two illustrated children in colorful plaid coats and boots"
   },
   {
-    "id": "portfolio4",
-    "title": "Pop up book experiment",
+    "id": 7,
+    "title": "Flowers animation",
     "category": "",
     "description": "",
-    "image": "assets/portfolio-4.jpg",
-    "alt": "Above & below \u2014 work by Cailin Osborne"
+    "image": "assets/green-animation-poster.jpg",
+    "video": "assets/green-animation.mp4",
+    "alt": "Animated flowers growing in a green scene"
+  },
+  {
+    "id": "portfolio2",
+    "title": "Exploration",
+    "category": "",
+    "description": "",
+    "image": "assets/portfolio-2.jpg",
+    "alt": "A quiet moment \u2014 work by Cailin Osborne"
   },
   {
     "id": "portfolio5",
@@ -65,12 +90,12 @@
     "alt": "A moment in the studio \u2014 work by Cailin Osborne"
   },
   {
-    "id": 7,
-    "title": "Flowers animation",
+    "id": "beatles-1",
+    "title": "Beatlemania crowd",
     "category": "",
     "description": "",
-    "image": "assets/green-animation-poster.jpg",
-    "video": "assets/green-animation.mp4",
-    "alt": "Animated flowers growing in a green scene"
+    "image": "assets/beatles-1.jpg",
+    "alt": "Illustrated Beatles fans behind a barricade",
+    "thumbnailPosition": "87% center"
   }
 ]
