@@ -151,3 +151,5 @@ body>header,body:not(.interior-page)>header,.interior-page>header{width:100%;max
 .book-row-3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .book-illustrations img{display:block;width:100%;height:auto}
 @media(max-width:520px){.book-row-3{grid-template-columns:minmax(0,1fr)}}
+
+.city-spread{position:relative;width:100%;aspect-ratio:2048/710;overflow:hidden}.book-illustrations .city-spread img{position:absolute;width:34.66796875%;height:288.4507042%;left:50%;top:50%;transform:translate(-50%,-50%) rotate(90deg)}
